@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antons</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <style>
+        body {
+            font-family: "Arial", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f0e3;
+            color: #333;
+            display: flex;
+        }
+
+        nav {
+            background-color: #fff;
+            padding: 20px;
+            width: 250px;
+            border-right: 1px solid #ddd;
+            overflow-y: auto;
+            height: 100vh;
+            position: fixed;
+        }
+
+        .logo {
+            margin-bottom: 30px;
+            border-bottom: #333 solid 1px;
+            text-align: center;
+
+        }
+
+        .logo img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .address {
+            margin-top: 20px;
+            font-size: smaller;
+            color: rgb(106, 14, 14);
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            border-bottom: #333 solid 1px;
+            text-align: center;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        nav li {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 10px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            display: block;
+            padding: 10px 0;
+        }
+
+        nav a:hover {
+            background-color: #f0f0f0;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            margin-left: 250px;
+        }
+
+
+        .img-section {
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .img-section img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+
+        }
+
+
+        .container {
+            width: 80%;
+            max-width: 960px;
+            padding: 20px;
+            margin-top: 20px;
+            align-items: center;
+            padding-left: 125px;
+        }
+
+        .calligraphy-text {
+            font-family: cursive;
+            font-size: 2em;
+            text-align: center;
+            margin-bottom: 20px;
+            color: rgb(106, 14, 14);
+        }
+
+        .menu-heading {
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+        }
+
+        .menu-description {
+            font-size: 1em;
+            line-height: 1.5;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        footer {
+            margin-top: 20px;
+            text-align: center;
+            color: #777;
+            font-size: smaller;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 50% 50%;
+            gap: 20px;
+            grid-template-rows: repeat(6 55vh);
+            row-gap: 20px;
+        }
+
+        @media screen and (width<600px) {
+            .main-content {
+                grid-template-columns: auto;
+            }
+        }
+
+        .img1 img {
+            width: 100%;
+            padding-bottom: 20px;
+        }
+
+        .img2 img {
+            width: 100%;
+            grid-row-start: 1;
+            grid-row-end: 5;
+        }
+
+        .img3 img {
+            width: 100%;
+            padding-bottom: 20px;
+            grid-row-start: 2;
+            grid-row-end: 5;
+        }
+
+        .img4 img {
+            width: 100%;
+            padding-bottom: 20px;
+            grid-row-start: 3;
+            grid-row-end: 4;
+        }
+
+        .img5 img {
+            width: 100%;
+            height: 127vh;
+            grid-row-start: 5;
+            grid-row-end: 7;
+        }
+
+        .img6 img {
+            width: 100%;
+            grid-row-start: 4;
+            grid-row-end: 5;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            width: 100%;
+        }
+
+        .top-section,
+        .bottom-section {
+            flex: 2;
+            display: flex;
+            width: max-content;
+            position: absolute;
+            left: 400px;
+        }
+
+        .left-section {
+            flex: 2;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            align-items: left;
+        }
+
+        .right-section {
+            flex: 1;
+            display: flex;
+            align-items: left;
+            background-image: url('https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/71992Antons_0922_LizClayman_00034.jpg?fit=max&w=1800&auto=format,compress');
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            font-family: "Didot Regular";
+        }
+
+        .menu-button {
+            background-color: transparent;
+            border: 1px solid black;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+            text-transform: uppercase;
+            font-weight: lighter;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .left-section h2 {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-style: italic;
+            font-weight: lighter;
+
+        }
+
+        .left-section>p {
+            color: rgb(106, 14, 14);
+        }
+
+        ul {
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/78939Antons_Logo.png"
+                alt="Antons Logo">
+        </div>
+        <div class="address">
+            <p>123 Hudson St</p>
+            <p>New York, NY 10013</p><br>
+        </div>
+        <ul><br>
+            <li><a href="#">RESERVE</a></li>
+            <li><a href="#">ORDER NOW!</a></li>
+            <li><a href="#">MENUS</a></li>
+            <li><a href="#">GIFT CARDS</a></li>
+            <li><a href="#">OUR STORY</a></li>
+            <li><a href="#">HOURS & LOCATION</a></li>
+            <li><a href="#">NEWSLETTER</a></li>
+            <li><a href="#">COMMUNITY</a></li>
+            <li><a href="#">CONTACT</a></li>
+            <li><a href="#">PRESS</a></li>
+            <li><a href="#">JOIN OUR TEAM</a></li>
+            <li><a href="#">F & F NEWSLETTER</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-content">
+
+        <section class="img1">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/78910antons-11-5-196103.jpg?fit=max&w=1800&auto=format,compress"
+                alt="Antons Interior">
+        </section>
+        <section class="img2">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/40945Antons_West_Village_Wine_Service.jpg?fit=max&w=1800&auto=format,compress"
+                alt="Wine Service">
+        </section>
+        <section class="img3">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/14129Antons_Florals_by_Fox_Fodder_Farm-2.jpg?fit=max&w=1800&auto=format,compress"
+                alt="Florals">
+        </section>
+        <section class="img4">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/33407Antons_0922_LizClayman_00201.jpg?fit=max&w=1800&auto=format,compress"
+                alt="Food">
+        </section>
+        <section class="img5">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/45955Antons_0922_LizClayman_00098.jpg?fit=max&w=1800&auto=format,compress"
+                alt="People at Antons">
+        </section>
+        <section class="img6">
+            <img src="https://images.getbento.com/accounts/36ae7752e94ab282ecee1043de81b5d2/media/images/7789Antons_0922_LizClayman_00011.jpg?fit=max&w=1800&auto=format,compress"
+                alt="Another view of Antons">
+        </section>
+
+        <div class="container">
+            <p class="calligraphy-text" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="100"
+                data-aos-offset="0">A cozy, nostalgic New York café and wine bar in the
+                heart of the West Village
+            </p>
+            <div class="container">
+                <div class="top-section">
+                    <div class="left-section">
+                        <h2 id="menus" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="300"
+                            data-aos-offset="0">Menus</h1>
+                            <p data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="500"
+                                data-aos-offset="0">Reimagining VYC's rich culinary history through comforting, eclectic
+                                American cuisine
+                                with
+                                deep European influences.</p>
+                            <button class="menu-button">Menus</button>
+                    </div>
+                    <div class="right-section" data-aos="fade-zoom-in" data-aos-easing="ease-in-back"
+                        data-aos-delay="800" data-aos-offset="0">
+                    </div>
+                </div>
+                <div class="bottom-section" data-aos="fade-zoom-in" data-aos-easing="ease-in-back" data-aos-delay="800"
+                    data-aos-offset="0">
+                    <div class="left-section">
+                    </div>
+                </div>
+                <script>
+                    AOS.init();
+                </script>
+</body>
+
+</html>
